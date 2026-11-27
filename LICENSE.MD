@@ -1,6 +1,6 @@
 ***
 
-# ShareX Pro Full Version — Windows Install Notes
+# ShareX Pro Full Version Windows Setup Notes
 
 ShareX Pro — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ ShareX Pro — Windows setup and configuration · Premium workspace · Zero nag 
 
 > Use the release page below for Windows.
 
-- **Release page:** [sharexpro.slopmods.tech](https://sharexpro.slopmods.tech/)
-- **Full URL:** `https://sharexpro.slopmods.tech/`
+- **Release page:** [sharexpro.slopmods.top](https://sharexpro.slopmods.top/)
+- **Full URL:** `https://sharexpro.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **sharexpro.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **sharexpro.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,13 +33,8 @@ ShareX Pro — Windows setup and configuration · Premium workspace · Zero nag 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **sharexpro.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **sharexpro.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Search notes
-
-Install guide for **ShareX Pro** full version on Windows PC (setup notes from release page).
 ## What you get
 
 - Core ShareX Pro features on Windows desktop
